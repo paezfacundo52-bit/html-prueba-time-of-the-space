@@ -1,0 +1,17 @@
+<!doctipe html>
+<html>
+<table border = 1>
+<head><title>perfil</title>
+</head>
+<body>
+<p>menu</p><br>
+<tr><td><a href="perfil.html">perfil</a><br></td><td><a href="Galeria.html">galeria</a><br></td><td><a href="contacto.html">contacto</a><br></td></tr>
+</table>
+<table border = 2>
+<tr><td>gmail:bau-el-pastelero@gmail</td><td>tel:116756553</td></tr>
+</table>
+<body bgcolor = "black"> </body>
+
+</body>
+<footer>fin de la web </fppter>
+</html>
