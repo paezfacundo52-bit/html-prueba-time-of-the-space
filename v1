@@ -1,0 +1,12 @@
+<table border=1>
+<body>
+<img src="me.jpg">
+</body>
+<tr><td></td><td>ELECTRONICOS PROFESIONALES</td><td></td></tr>
+<tr><td>NOMBRE</td><td>NOTA1</td><td>NOTA2</td><td>NOTA3</td><td>PROMEDIO</td></tr>
+<tr><td>zaid</td><td>10</td><td>10</td><td>10</td><td>10</td></tr>
+<tr><td>isa</td><td>6</td><td>7</td><td>5</td><td>6,3</td></tr>
+<tr><td>caro</td><td>8</td><td>9</td><td>10</td><td>9</td></tr>
+<tr><td>dai</td><td>9</td><td>8</td><td>10</td><td>9,4</td></tr>
+<tr><td>facu</td><td>7</td><td>8</td><td>8</td><td>7.7</td></tr>
+</table>
